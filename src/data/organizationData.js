@@ -239,7 +239,7 @@ export const organizationData = {
       description: "Menghubungkan mahasiswa pascasarjana ITS dengan ekosistem akademik global melalui konferensi ilmiah internasional, simposium riset, serta inisiasi jejaring universitas mitra dunia.",
       leader: {
         name: "Nabila Amanda Farraswary",
-        nrp: "5010211009",
+        nrp: "6010252014",
         role: "Ketua Divisi",
         program: "Magister (S2)",
         department: "Teknik Industri"
