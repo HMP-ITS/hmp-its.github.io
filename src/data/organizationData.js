@@ -364,10 +364,10 @@ export const organizationData = {
     {
       title: "Struktur Kepengurusan HMP ITS 2026",
       category: "Ketetapan Kepengurusan",
-      date: "Oktober 2026",
+      date: "5 Januari 2026",
       format: "PDF",
       fileUrl: "/documents/Struktur Kepengurusan HMP ITS 2026.pdf",
-      description: "Bagan resmi susunan kepengurusan HMP ITS Tahun 2026 yang terdiri dari Pembina, BPH, dan 7 Divisi."
+      description: "Keputusan Rektor ITS No. 179/IT2/T/HK.00.01/I/2026 beserta Lampiran I susunan kepengurusan HMP ITS Tahun 2026 (Pembina, BPH, dan 7 Divisi)."
     },
     {
       title: "Tata Tertib MUBES HMP ITS 2026",
